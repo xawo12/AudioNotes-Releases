@@ -1,14 +1,14 @@
 {
-  "tag_name": "v10.9",
-  "name": "Audio Notes v10.9",
-  "version": "10.9",
-  "versionName": "10.9",
-  "versionCode": 98,
-  "apk_url": "https://github.com/xawo12/AudioNotes-Releases/releases/download/v10.9/AudioNotes_Release.apk",
+  "tag_name": "v10.10",
+  "name": "Audio Notes v10.10",
+  "version": "10.10",
+  "versionName": "10.10",
+  "versionCode": 99,
+  "apk_url": "https://github.com/xawo12/AudioNotes-Releases/releases/download/v10.10/AudioNotes_Release.apk",
   "assets": [
     {
       "name": "AudioNotes_Release.apk",
-      "browser_download_url": "https://github.com/xawo12/AudioNotes-Releases/releases/download/v10.9/AudioNotes_Release.apk"
+      "browser_download_url": "https://github.com/xawo12/AudioNotes-Releases/releases/download/v10.10/AudioNotes_Release.apk"
     },
     {
       "name": "version.json",
